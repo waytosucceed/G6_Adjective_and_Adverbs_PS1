@@ -1,0 +1,232 @@
+{
+  "heading": "G6_Adjective v/s Adverb_(MCQs)",
+  "topics": [
+    {
+      "heading": "Adjective v/s Adverb",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Fill in the blank: <br>The word \"slow\" in \"The turtle is slow\" is an __________."],
+    "options": [
+      { "text": "adverb" },
+      { "text": "adjective" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which word is an adverb in the sentence: <br>\"She finished her work very quickly\"?"],
+    "options": [
+      { "text": "Finished" },
+      { "text": "Her" },
+      { "text": "Quickly" },
+      { "text": "Very" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Identify the adjective in the sentence:<br> \"The extremely tall building blocked the sunlight.\""],
+    "options": [
+      { "text": "Extremely" },
+      { "text": "Tall" },
+      { "text": "Blocked" },
+      { "text": "Sunlight" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Choose the correct adjective:<br> \"The _____ lake was crystal clear.\""],
+    "options": [
+      { "text": "Large" },
+      { "text": "Largely" },
+      { "text": "Largeness" },
+      { "text": "Largest" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which word is an adverb in the sentence: <br>\"She almost always arrives early\"?"],
+    "options": [
+      { "text": "Almost" },
+      { "text": "Always" },
+      { "text": "Arrives" },
+      { "text": "Early" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the adjective in the sentence:<br> \"The rapidly flowing river was dangerous.\""],
+    "options": [
+      { "text": "Rapidly" },
+      { "text": "Flowing" },
+      { "text": "River" },
+      { "text": "Dangerous" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Choose the adverb to complete the sentence: <br>\"She danced _____ during the recital.\""],
+    "options": [
+      { "text": "Graceful" },
+      { "text": "Gracefully" },
+      { "text": "Gracefulness" },
+      { "text": "Gracious" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which word is an adjective in the sentence: <br>\"The brightly lit room was spacious\"?"],
+    "options": [
+      { "text": "Brightly" },
+      { "text": "Lit" },
+      { "text": "Room" },
+      { "text": "Spacious" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which is the correct form to complete the sentence:<br> \"He plays the piano _____\"?"],
+    "options": [
+      { "text": "Good" },
+      { "text": "Well" },
+      { "text": "Goodly" },
+      { "text": "Better" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Choose the adjective to complete the sentence: <br>\"The _____ cake was delicious.\""],
+    "options": [
+      { "text": "Sweetly" },
+      { "text": "Sweeter" },
+      { "text": "Sweet" },
+      { "text": "Sweetness" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which word is an adverb in the sentence: <br>\"He completed his homework exceptionally well\"?"],
+    "options": [
+      { "text": "Completed" },
+      { "text": "Homework" },
+      { "text": "Exceptionally" },
+      { "text": "Well" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Identify the adjective in the sentence:<br> \"The old man walked slowly.\""],
+    "options": [
+      { "text": "Old" },
+      { "text": "Man" },
+      { "text": "Walked" },
+      { "text": "Slowly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which word is an adverb in the sentence: <br>\"She usually arrives early\"?"],
+    "options": [
+      { "text": "She" },
+      { "text": "Usually" },
+      { "text": "Arrives" },
+      { "text": "Early" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Choose the correct form to complete the sentence: <br>\"The artist painted the portrait _____.\""],
+    "options": [
+      { "text": "Careful" },
+      { "text": "Carefulness" },
+      { "text": "Carefully" },
+      { "text": "Caring" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Identify the adjective and the adverb in the sentence: <br>\"The quickly moving car swerved to avoid the big pothole.\""],
+    "options": [
+      { "text": "Quickly (adverb), big (adjective)" },
+      { "text": "Moving (adjective), swerved (adverb)" },
+      { "text": "Car (adjective), pothole (adverb)" },
+      { "text": "Swerved (adverb), quickly (adjective)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Identify the adjective and the adverb in the sentence:<br> \"She happily skipped down the narrow path.\""],
+    "options": [
+      { "text": "Happily (adjective), narrow (adverb)" },
+      { "text": "Narrow (adjective), skipped (adverb)" },
+      { "text": "Skipped (adjective), happily (adverb)" },
+      { "text": "Happily (adverb), narrow (adjective)" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": ["Identify the adjective and the adverb in the sentence: <br>\"The extremely tall man walked slowly.\""],
+    "options": [
+      { "text": "Extremely (adjective), walked (adverb)" },
+      { "text": "Tall (adjective), slowly (adverb)" },
+      { "text": "Man (adjective), extremely (adverb)" },
+      { "text": "Walked (adjective), tall (adverb)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Choose the correct meaning of the word “trotted” in this sentence:<br> “The old woman trotted down the dusty road with a bright smile.”"],
+    "options": [
+      { "text": "Walked very slowly with difficulty" },
+      { "text": "Moved at a steady, quick pace with short steps" },
+      { "text": "Jumped high into the air" },
+      { "text": "Crawled carefully along the ground" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which sentence uses the word “mercy” correctly?"],
+    "options": [
+      { "text": "He showed mercy by shouting loudly at the child." },
+      { "text": "The cat slept in mercy all afternoon." },
+      { "text": "The judge showed mercy by giving a lighter punishment." },
+      { "text": "Mercy means to run very fast." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["What does “scant” mean in this sentence?<br> “They had a scant supply of water during the long summer.”"],
+    "options": [
+      { "text": "More than enough" },
+      { "text": "Colourful and bright" },
+      { "text": "Barely enough" },
+      { "text": "Easy to find" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
